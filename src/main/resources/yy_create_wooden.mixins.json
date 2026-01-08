@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.yymod.createwooden.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "yy_create_wooden.refmap.json",
+  "mixins": [
+    "KineticBlockEntityMixin"
+  ],
+  "client": [
+  ],
+  "server": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

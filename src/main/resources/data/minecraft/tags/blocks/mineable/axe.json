@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "yy_create_wooden:wooden_cogwheel",
+    "yy_create_wooden:wooden_large_cogwheel",
+    "yy_create_wooden:wooden_shaft"
+  ]
+}

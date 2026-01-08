@@ -1,0 +1,9 @@
+{
+  "parent": "create:block/large_cogwheel",
+  "textures": {
+    "0": "yy_create_wooden:block/piston_extension_side",
+    "3": "yy_create_wooden:block/piston_extension_top",
+    "4": "yy_create_wooden:block/large_cogwheel",
+    "particle": "yy_create_wooden:block/large_cogwheel"
+  }
+}
